@@ -1,0 +1,15 @@
+请将以下图标文件放置到此目录：
+- chat.png (AI聊天图标)
+- chat-active.png (AI聊天选中图标)
+- tools.png (AI工具图标)
+- tools-active.png (AI工具选中图标)
+- friends.png (好友图标)
+- friends-active.png (好友选中图标)
+- payment.png (支付图标)
+- payment-active.png (支付选中图标)
+
+建议使用 24x24 或 48x48 像素的 PNG 格式图标。
+也可以使用 base64 编码的图片数据。
+
+临时解决方案：
+在 pages.json 中暂时注释掉 iconPath 和 selectedIconPath，或使用网络图片URL。
