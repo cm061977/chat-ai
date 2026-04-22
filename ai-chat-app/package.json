@@ -1,0 +1,29 @@
+{
+  "name": "ai-chat-app",
+  "version": "1.0.0",
+  "description": "AI聊天及工具应用 - UniApp Vue3 TypeScript",
+  "main": "main.js",
+  "scripts": {
+    "dev:h5": "uni -p h5",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:h5": "uni build -p h5",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "type-check": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "^3.0.0-alpha-4060720250520001",
+    "@dcloudio/uni-h5": "^3.0.0-alpha-4060720250520001",
+    "@dcloudio/uni-mp-weixin": "^3.0.0-alpha-4060720250520001",
+    "crypto-js": "^4.3.1",
+    "pinia": "^3.0.2",
+    "uuid": "^11.1.0",
+    "vue": "^3.5.17"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "^3.0.0-alpha-4060720250520001",
+    "@dcloudio/vite-plugin-uni": "^3.0.0-alpha-4060720250520001",
+    "@vue/tsconfig": "^6.0.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.0"
+  }
+}
